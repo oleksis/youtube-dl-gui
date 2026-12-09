@@ -1,17 +1,17 @@
 # yt-dlg localization file.
 # FIRST AUTHOR: Sotiris Papadopoulos <ytubedlg@gmail.com>, 2015.
-#
+# SECOND AUTHOR: Luigi Baldoni <aloisio@gmx.com>, 2017
 # Translators:
-# Luigi Baldoni <aloisio@gmx.com>, 2017
+# Luca Bastiani <bastianiluca@gmail>, 2026
 # Oleksis Fraga Menéndez, 2022
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: yt-dlg 1.8.4\n"
 "POT-Creation-Date: 2022-10-17 03:54-0400\n"
-"PO-Revision-Date: 2022-10-17 09:35+0000\n"
-"Last-Translator: Luigi Baldoni <aloisio@gmx.com>\n"
-"Language-Team: Italian (Italy) (https://www.transifex.com/yt-dlg/teams/154205/it_IT/)\n"
+"PO-Revision-Date: 2026-12-09 09:35+0000\n"
+"Last-Translator: Luca Bastiani <bastianiluca@gmail.com>\n"
+"Language-Team: Italian (Italy) (https://transifex.com)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -21,11 +21,11 @@ msgstr ""
 
 #: youtube_dl_gui/app.py:148
 msgid "Failed to locate CLI Backend and updates are disabled"
-msgstr ""
+msgstr "Impossibile individuare il backend CLI e gli aggiornamenti sono disabilitati"
 
 #: youtube_dl_gui/app.py:149
 msgid "Error"
-msgstr ""
+msgstr "Errore"
 
 #: youtube_dl_gui/formats.py:10
 msgid "ID"
@@ -66,7 +66,7 @@ msgstr "Aggiorna"
 
 #: youtube_dl_gui/mainframe.py:243
 msgid "Setting"
-msgstr ""
+msgstr "Impostazioni"
 
 #: youtube_dl_gui/mainframe.py:244 youtube_dl_gui/optionsframe.py:39
 msgid "Options"
@@ -138,6 +138,7 @@ msgstr "Mostra registro"
 msgid ""
 "Downloaded {0} URL(s) in {1} day(s) {2} hour(s) {3} minute(s) {4} second(s)"
 msgstr ""
+"Scaricati {0} URL in {1} giorni, {2} ore, {3} minuti e {4} secondi"
 
 #: youtube_dl_gui/mainframe.py:265
 msgid "Downloads completed"
@@ -182,15 +183,15 @@ msgstr "Aggiornamento già in corso"
 
 #: youtube_dl_gui/mainframe.py:281
 msgid "Downloading latest CLI Backend. Please wait..."
-msgstr ""
+msgstr "Scaricamento dell'ultimo backend CLI. Attendi..."
 
 #: youtube_dl_gui/mainframe.py:282
 msgid "CLI Backend download failed [{0}]"
-msgstr ""
+msgstr "Scaricamento del backend CLI non riuscito [{0}]"
 
 #: youtube_dl_gui/mainframe.py:283
 msgid "Successfully downloaded CLI Backend."
-msgstr ""
+msgstr "Backend CLI scaricato correttamente."
 
 #: youtube_dl_gui/mainframe.py:285
 msgid "Unable to open directory: '{dir}'. The specified path does not exist"
@@ -212,7 +213,7 @@ msgstr "Estensione"
 
 #: youtube_dl_gui/mainframe.py:295
 msgid "Size"
-msgstr "Size"
+msgstr "Dimensione"
 
 #: youtube_dl_gui/mainframe.py:296
 msgid "Percent"
@@ -220,7 +221,7 @@ msgstr "Percentuale"
 
 #: youtube_dl_gui/mainframe.py:297
 msgid "ETA"
-msgstr "ETA"
+msgstr "Tempo stimato"
 
 #: youtube_dl_gui/mainframe.py:298
 msgid "Speed"
@@ -240,7 +241,7 @@ msgstr "Copia comando"
 
 #: youtube_dl_gui/mainframe.py:393 youtube_dl_gui/widgets.py:517
 msgid "Clip Multimedia"
-msgstr ""
+msgstr "Taglia file multimediale"
 
 #: youtube_dl_gui/mainframe.py:394
 msgid "Open destination"
@@ -252,7 +253,7 @@ msgstr "Reinserisci"
 
 #: youtube_dl_gui/mainframe.py:627
 msgid "Item is active, can not set the multimedia clip"
-msgstr ""
+msgstr "L'elemento è attivo, impossibile impostare il taglio multimediale"
 
 #: youtube_dl_gui/mainframe.py:702
 msgid "Resume"
@@ -315,6 +316,8 @@ msgid ""
 "Updates are disabled for your system. Please use the system's package "
 "manager to update the CLI Backend."
 msgstr ""
+"Gli aggiornamenti sono disabilitati per il tuo sistema. Usa il gestore "
+"pacchetti di sistema per aggiornare il backend CLI."
 
 #: youtube_dl_gui/mainframe.py:1420
 msgid "Are you sure you want to exit?"
@@ -354,19 +357,19 @@ msgstr "Extra"
 
 #: youtube_dl_gui/optionsframe.py:333 youtube_dl_gui/optionsframe.py:722
 msgid "Albanian"
-msgstr ""
+msgstr "Albanese"
 
 #: youtube_dl_gui/optionsframe.py:334
 msgid "Arabic"
-msgstr ""
+msgstr "Arabo"
 
 #: youtube_dl_gui/optionsframe.py:335
 msgid "Cuba"
-msgstr ""
+msgstr "Cuba"
 
 #: youtube_dl_gui/optionsframe.py:336
 msgid "Czech"
-msgstr ""
+msgstr "Ceco"
 
 #: youtube_dl_gui/optionsframe.py:337 youtube_dl_gui/optionsframe.py:712
 msgid "German"
@@ -387,312 +390,238 @@ msgstr "Italiano"
 
 #: youtube_dl_gui/optionsframe.py:341
 msgid "Japanese"
-msgstr ""
+msgstr "Giapponese"
 
 #: youtube_dl_gui/optionsframe.py:342
 msgid "Korean"
-msgstr ""
+msgstr "Coreano"
 
 #: youtube_dl_gui/optionsframe.py:343 youtube_dl_gui/optionsframe.py:716
 msgid "Polish"
-msgstr ""
+msgstr "Polacco"
 
 #: youtube_dl_gui/optionsframe.py:344 youtube_dl_gui/optionsframe.py:717
 msgid "Portuguese"
 msgstr "Portoghese"
-
 #: youtube_dl_gui/optionsframe.py:345 youtube_dl_gui/optionsframe.py:718
 msgid "Russian"
 msgstr "Russo"
-
 #: youtube_dl_gui/optionsframe.py:346
 msgid "Slovak"
-msgstr ""
-
+msgstr "Slovacco"
 #: youtube_dl_gui/optionsframe.py:347 youtube_dl_gui/optionsframe.py:719
 msgid "Spanish"
 msgstr "Spagnolo"
-
 #: youtube_dl_gui/optionsframe.py:348
 msgid "Simplified Chinese"
-msgstr ""
-
+msgstr "Cinese semplificato"
 #: youtube_dl_gui/optionsframe.py:349
 msgid "Traditional Chinese"
-msgstr ""
-
+msgstr "Cinese tradizionale"
 #: youtube_dl_gui/optionsframe.py:352
 msgid "Language"
 msgstr "Lingua"
-
 #: youtube_dl_gui/optionsframe.py:357
 msgid "Filename format"
 msgstr "Formato nome file"
-
 #: youtube_dl_gui/optionsframe.py:364
 msgid "Filename options"
 msgstr "Opzioni nome file"
-
 #: youtube_dl_gui/optionsframe.py:366
 msgid "Restrict filenames to ASCII"
 msgstr "Limita nomi file ad ASCII"
-
 #: youtube_dl_gui/optionsframe.py:369
 msgid "More options"
 msgstr "Più opzioni"
-
 #: youtube_dl_gui/optionsframe.py:371
 msgid "Dark theme"
-msgstr ""
-
+msgstr "Tema scuro"
 #: youtube_dl_gui/optionsframe.py:373
 msgid "Confirm on exit"
 msgstr "Chiedi conferma all'uscita"
-
 #: youtube_dl_gui/optionsframe.py:374
 msgid "Confirm item deletion"
 msgstr "Chiedi conferma per eliminare elementi"
-
 #: youtube_dl_gui/optionsframe.py:376
 msgid "Inform me on download completion"
 msgstr "Informami al termine degli scaricamenti"
-
 #: youtube_dl_gui/optionsframe.py:380
 msgid "Shutdown on download completion"
 msgstr "Arresto al termine degli scaricamenti"
-
 #: youtube_dl_gui/optionsframe.py:392
 msgid "SUDO password"
 msgstr "password SUDO"
-
 #: youtube_dl_gui/optionsframe.py:494 youtube_dl_gui/optionsframe.py:1013
 msgid "In order for the changes to take effect please restart {0}"
 msgstr "Per attivare i cambiamenti è necessario riavviare {0}"
-
 #: youtube_dl_gui/optionsframe.py:497 youtube_dl_gui/optionsframe.py:1016
 msgid "Restart"
 msgstr "Riavvia"
-
 #: youtube_dl_gui/optionsframe.py:578
 msgid "high"
 msgstr "alta"
-
 #: youtube_dl_gui/optionsframe.py:579
 msgid "mid"
 msgstr "media"
-
 #: youtube_dl_gui/optionsframe.py:580
 msgid "low"
 msgstr "bassa"
-
 #: youtube_dl_gui/optionsframe.py:583
 msgid "Video formats"
 msgstr "Formati video"
-
 #: youtube_dl_gui/optionsframe.py:588
 msgid "Audio formats"
 msgstr "Formati audio"
-
 #: youtube_dl_gui/optionsframe.py:593
 msgid "Post-Process options"
 msgstr "Opzioni post-elaborazione"
-
 #: youtube_dl_gui/optionsframe.py:594
 msgid "Keep original files"
 msgstr "Conserva file originali"
-
 #: youtube_dl_gui/optionsframe.py:596
 msgid "Extract audio from video file"
 msgstr "Estrai audio dal file video"
-
 #: youtube_dl_gui/optionsframe.py:599
 msgid "Embed thumbnail in audio file"
 msgstr "Incorpora miniatura nel file audio"
-
 #: youtube_dl_gui/optionsframe.py:601
 msgid "Add metadata to file"
 msgstr "Aggiungi metadati al file"
-
 #: youtube_dl_gui/optionsframe.py:603
 msgid "Audio quality"
 msgstr "Qualità audio"
-
 #: youtube_dl_gui/optionsframe.py:713
 msgid "Greek"
 msgstr "Greco"
-
 #: youtube_dl_gui/optionsframe.py:714
 msgid "Hebrew"
 msgstr "Ebraico"
-
 #: youtube_dl_gui/optionsframe.py:720
 msgid "Swedish"
 msgstr "Svedese"
-
 #: youtube_dl_gui/optionsframe.py:721
 msgid "Turkish"
 msgstr "Turco"
-
 #: youtube_dl_gui/optionsframe.py:723
 msgid "Chinese"
-msgstr ""
-
+msgstr "Cinese"
 #: youtube_dl_gui/optionsframe.py:727
 msgid "None"
 msgstr "Nessuno"
-
 #: youtube_dl_gui/optionsframe.py:728
 msgid "Automatic subtitles (YOUTUBE ONLY)"
 msgstr "Sottotitoli automatici (SOLO YOUTUBE)"
-
 #: youtube_dl_gui/optionsframe.py:729
 msgid "All available subtitles"
 msgstr "Tutti i sottotitoli disponibili"
-
 #: youtube_dl_gui/optionsframe.py:730
 msgid "Subtitles by language"
 msgstr "Sottotitoli per lingua"
-
 #: youtube_dl_gui/optionsframe.py:733
 msgid "Subtitles"
 msgstr "Sottotitoli"
-
 #: youtube_dl_gui/optionsframe.py:739
 msgid "Subtitles options"
 msgstr "Opzioni sottotitoli"
-
 #: youtube_dl_gui/optionsframe.py:741
 msgid "Embed subtitles into video file (mp4 ONLY)"
 msgstr "Incorpora sottotitoli nel file video (SOLO mp4)"
-
 #: youtube_dl_gui/optionsframe.py:744
 msgid "Playlist"
 msgstr "Scaletta"
-
 #: youtube_dl_gui/optionsframe.py:750 youtube_dl_gui/optionsframe.py:755
 msgid "Max"
 msgstr "Massimo"
-
 #: youtube_dl_gui/optionsframe.py:753
 msgid "Filesize"
 msgstr "Dimensione file"
-
 #: youtube_dl_gui/optionsframe.py:760
 msgid "Min"
 msgstr "Minimo"
-
 #: youtube_dl_gui/optionsframe.py:914
 msgid "Retries"
 msgstr "Tentativi"
-
 #: youtube_dl_gui/optionsframe.py:917
 msgid "Authentication"
 msgstr "Autenticazione"
-
 #: youtube_dl_gui/optionsframe.py:919
 msgid "Username"
 msgstr "Nome utente"
-
 #: youtube_dl_gui/optionsframe.py:921
 msgid "Password"
 msgstr "Password"
-
 #: youtube_dl_gui/optionsframe.py:923
 msgid "Video password"
 msgstr "Password video"
-
 #: youtube_dl_gui/optionsframe.py:926
 msgid "Network"
 msgstr "Rete"
-
 #: youtube_dl_gui/optionsframe.py:928
 msgid "Proxy"
 msgstr "Proxy"
-
 #: youtube_dl_gui/optionsframe.py:930
 msgid "User agent"
 msgstr "User agent"
-
 #: youtube_dl_gui/optionsframe.py:932
 msgid "Referer"
 msgstr "Referer"
-
 #: youtube_dl_gui/optionsframe.py:935
 msgid "Logging"
 msgstr "Registro"
-
 #: youtube_dl_gui/optionsframe.py:938
 msgid "Enable log"
 msgstr "Abilita registro"
-
 #: youtube_dl_gui/optionsframe.py:940
 msgid "View"
 msgstr "Visualizza"
-
 #: youtube_dl_gui/optionsframe.py:941
 msgid "Clear"
 msgstr "Pulisci"
-
 #: youtube_dl_gui/optionsframe.py:1062
 msgid "CLI Backend"
-msgstr ""
-
+msgstr "Backend CLI"
 #: youtube_dl_gui/optionsframe.py:1066
 msgid "CLI Backend command line options (e.g. --help)"
-msgstr ""
-
+msgstr "Opzioni da riga di comando per il backend CLI (es. --help)"
 #: youtube_dl_gui/optionsframe.py:1070
 msgid "Extra options"
 msgstr "Opzioni extra"
-
 #: youtube_dl_gui/optionsframe.py:1072
 msgid "Debug CLI Backend"
-msgstr ""
-
+msgstr "Debug del backend CLI"
 #: youtube_dl_gui/optionsframe.py:1073
 msgid "Ignore errors"
 msgstr "Ignora errori"
-
 #: youtube_dl_gui/optionsframe.py:1074
 msgid "Ignore CLI Backend config"
-msgstr ""
-
+msgstr "Ignora configurazione del backend CLI"
 #: youtube_dl_gui/optionsframe.py:1075
 msgid "No mtime"
 msgstr "No mtime"
-
 #: youtube_dl_gui/optionsframe.py:1076
 msgid "Prefer native HLS"
 msgstr "HLS nativo preferito"
-
 #: youtube_dl_gui/widgets.py:373
 msgid "Yes"
-msgstr ""
-
+msgstr "Sì"
 #: youtube_dl_gui/widgets.py:374
 msgid "No"
-msgstr ""
-
+msgstr "No"
 #: youtube_dl_gui/widgets.py:440 youtube_dl_gui/widgets.py:696
 msgid "Cancel"
 msgstr "Annulla"
-
 #: youtube_dl_gui/widgets.py:529
 msgid "Clip start"
-msgstr ""
-
+msgstr "Inizio taglio"
 #: youtube_dl_gui/widgets.py:549
 msgid "Clip end"
-msgstr ""
-
+msgstr "Fine taglio"
 #: youtube_dl_gui/widgets.py:665
 msgid "Invalid timespan"
-msgstr ""
-
+msgstr "Intervallo di tempo non valido"
 #: youtube_dl_gui/widgets.py:695
 msgid "OK"
 msgstr "OK"
-
 #: youtube_dl_gui/widgets.py:758
 msgid "Log Viewer"
 msgstr "Visualizzatore registro"
